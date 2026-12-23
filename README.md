@@ -1,4 +1,14 @@
-## Hi there 👋
+# Hi, I'm Tonghao Cui (崔同昊)
+
+Sophomore in New Energy Science & Engineering, building practical AI products & contributing to open source.
+
+- **Live Project:** [Wenwen (heywenwen.com)](https://heywenwen.com) — AI companionship & anti-fraud agent for older adults (iMessage & Web). Built from idea to launch in 8 days with 40-case blind/red-team evaluation.
+- **Merged Open-Source PRs:**
+  - [AstrBot #11648](https://github.com/AstrBotDevs/AstrBot/pull/11648)
+  - [pybind11 #6342](https://github.com/pybind/pybind11/pull/6342) — improved test reporting for abnormal GIL subprocess exits
+  - [pybind11 #6343](https://github.com/pybind/pybind11/pull/6343) — clarified long double indexing docs (fixes #5428)
+- **Interests:** AI Product · Agent Applications · Evaluation & Red-Teaming
+- **Contact:** royxzyz8393@gmail.com
 
 <!--
 **royxzyz8393-prog/royxzyz8393-prog** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
